@@ -34,9 +34,17 @@ propio teclado, pulsa las mismas teclas que tú, usa su ratón y aparece en OBS 
 |:---:|:---:|:---:|:---:|
 | <img src="docs/snapshots/2d-ranita.png" width="190"> | <img src="docs/snapshots/3d-navidad.png" width="190"> | <img src="docs/snapshots/3d-teclado-rgb.png" width="190"> | <img src="docs/snapshots/2d-privacidad.png" width="190"> |
 
-## 🚀 Empezar
+## 🚀 Instalación
 
-Necesitas Windows 10/11 y [Node.js](https://nodejs.org) 20 o superior.
+Necesitas Windows 10/11 y [Node.js](https://nodejs.org) 20 o superior (versión LTS).
+
+1. Haz doble clic en **`Instalar SunnyCast.cmd`**. Instala lo necesario y crea el acceso directo **SunnyCast** en tu escritorio.
+2. Abre SunnyCast desde ese acceso directo. Solo tienes que instalar una vez.
+
+Si no tienes Node.js, el instalador abre su web para que lo descargues.
+
+<details>
+<summary>Para desarrolladores</summary>
 
 ```powershell
 npm install
@@ -44,6 +52,8 @@ npm start
 ```
 
 También puedes abrirlo con doble clic en **`SunnyCast.cmd`**.
+
+</details>
 
 - **Arrastra** al gato para moverlo y **clic derecho** para abrir su menú.
 - **Mantén pulsada su cabeza** para acariciarlo.

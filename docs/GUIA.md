@@ -41,14 +41,15 @@ y [LICENSE](../LICENSE).
 * [Node.js](https://nodejs.org) 20 o superior (probado con 24.14)
 * OBS Studio 28+ (probado con 32.2.2) si lo vas a usar en streams
 
-## Ejecutar
+## Instalar y ejecutar
 
-```powershell
-npm install     # sólo la primera vez (también compila el motor 2D/3D)
-npm start
-```
+1. Instala [Node.js](https://nodejs.org) (versión LTS). Sólo la primera vez.
+2. Haz doble clic en **`Instalar SunnyCast.cmd`**. Instala las dependencias, compila el motor 2D/3D
+   y crea el acceso directo **SunnyCast** en el escritorio. Si falta Node.js, abre su web.
+3. Abre SunnyCast con ese acceso directo. No vuelve a hacer falta instalar nada.
 
-o haz doble clic en **`SunnyCast.cmd`** (no abre consola).
+Para desarrolladores, también puedes usar `npm install` y `npm start`, o doble clic en
+**`SunnyCast.cmd`** (no abre consola).
 
 * El gato aparece abajo a la derecha. **Arrástralo** para moverlo; **clic corto** = corazón;
   **mantén pulsada su cabeza** para acariciarlo; **clic derecho** para su menú.
