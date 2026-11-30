@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Accesorio de ejemplo basado en imagen (pinza con estrella). Puedes reemplazarlo por
+       cualquier PNG/SVG con fondo transparente. -->
+  <defs>
+    <radialGradient id="g" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.55" stop-color="#ffd14f"/>
+      <stop offset="1" stop-color="#e9a51e"/>
+    </radialGradient>
+    <linearGradient id="clip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3e6ee"/>
+      <stop offset="1" stop-color="#9aa1b3"/>
+    </linearGradient>
+  </defs>
+  <!-- Pinza metálica detrás -->
+  <path d="M10 50 C22 44 42 40 58 40" fill="none" stroke="#5d6375" stroke-width="7" stroke-linecap="round"/>
+  <path d="M10 50 C22 44 42 40 58 40" fill="none" stroke="url(#clip)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Estrella de puntas redondeadas -->
+  <path d="M32 6 Q34.6 6 36 10 L39.2 19.6 Q40 22 42.6 22.2 L52.6 22.6 Q57 23 54 26.4 L46 32.8 Q44 34.4 44.8 36.8 L47.8 46.6 Q49 51 45 48.6 L36.4 43 Q32 40.4 27.6 43 L19 48.6 Q15 51 16.2 46.6 L19.2 36.8 Q20 34.4 18 32.8 L10 26.4 Q7 23 11.4 22.6 L21.4 22.2 Q24 22 24.8 19.6 L28 10 Q29.4 6 32 6 Z"
+        fill="url(#g)" stroke="#a8740f" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Carita -->
+  <ellipse cx="26.5" cy="29" rx="2.2" ry="2.8" fill="#4a3208"/>
+  <ellipse cx="37.5" cy="29" rx="2.2" ry="2.8" fill="#4a3208"/>
+  <circle cx="25.8" cy="28" r="0.8" fill="#fff"/>
+  <circle cx="36.8" cy="28" r="0.8" fill="#fff"/>
+  <path d="M28.5 34.5 Q32 37.5 35.5 34.5" fill="none" stroke="#4a3208" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="22" cy="34" rx="2.8" ry="1.6" fill="#ff8fa8" opacity="0.6"/>
+  <ellipse cx="42" cy="34" rx="2.8" ry="1.6" fill="#ff8fa8" opacity="0.6"/>
+  <!-- Brillo -->
+  <path d="M27 13 Q29 10 31 10" fill="none" stroke="#fffbe0" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+</svg>

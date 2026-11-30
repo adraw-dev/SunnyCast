@@ -1,0 +1,534 @@
+{
+  "gallery": [
+    {
+      "name": "gato-Sunny",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-noche",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-mandarina",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-pinguino",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-retazos",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-capuchino",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-nube",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "gato-bollito",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "tecla-A",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "tecla-L",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "tecla-espacio",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "tecla-enter",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "tecla-1-y-shift",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "tras-teclear",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "raton",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "raton-empezando",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "raton-clic",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "raton-y-tecla-A",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "zurdo-raton",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "dormido",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "caricia",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "mira-cursor-cerca",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "bostezo",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "ojos-almendrados",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "ojos-azules",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "ranita",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "combo",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "sticker",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "sin-teclado",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "brazos-pecho-Sunny",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "brazos-pecho-pinguino",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "brazos-pecho-capuchino",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "brazos-pecho-retazos",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "rgb-ola",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "rgb-respiracion",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "rgb-reactiva",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "rgb-apagada",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-sombrero-copa",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-bombin",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gorro-rojo",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gorro-azul",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gorro-amarillo",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gorro-rosa",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gorro-navidad",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-ranita",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-fiesta",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-corona",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-mago",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-chef",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-lazo-rosa",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-lazo-rojo",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-flor",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-orejas-conejo",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-cuernitos",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-estrella",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gafas-redondas",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gafas-sol",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-gafas-corazon",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-collar-cascabel",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-pajarita",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-bufanda",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-ranita-noche",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-ranita-nube",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-ranita-bollito",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-ranita-chibi",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "acc-ranita-parpadeo",
+      "closeUp": true,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-Sunny",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-noche",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-mandarina",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-pinguino",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-retazos",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-capuchino",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-nube",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-bollito",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-tecleando",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-ranita",
+      "closeUp": false,
+      "transparentCorners": true
+    },
+    {
+      "name": "chibi-navidad",
+      "closeUp": false,
+      "transparentCorners": true
+    }
+  ],
+  "window": {
+    "width": 420,
+    "height": 440,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "catPixelsPercent": 31.9
+  },
+  "obs": {
+    "status": {
+      "running": true,
+      "port": 39271,
+      "clients": 1,
+      "error": null
+    },
+    "page": 200,
+    "engine": 200,
+    "traversalBlocked": true,
+    "eventsType": "text/event-stream",
+    "eventsHasConfig": true,
+    "pageCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "clientsWhileOpen": 2
+  },
+  "consoleErrors": [],
+  "ok": true,
+  "engines": {
+    "2d": {
+      "loaded": true,
+      "idle": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filledPercent": 30
+      },
+      "typing": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filledPercent": 31.3
+      }
+    },
+    "3d": {
+      "loaded": true,
+      "idle": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filledPercent": 45.9
+      },
+      "typing": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filledPercent": 46.1
+      }
+    },
+    "hat2d": {
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "filledPercent": 33.4
+    },
+    "acc3d": {
+      "count": 24,
+      "missing": [],
+      "earsOk": true,
+      "ranita": {
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "filledPercent": 50.6
+      }
+    },
+    "rgb": {
+      "2d": {
+        "colorfulOn": 1.82,
+        "colorfulOff": 0.33
+      },
+      "3d": {
+        "colorfulOn": 5.26,
+        "colorfulOff": 0.82
+      }
+    }
+  },
+  "windows": {
+    "2d": {
+      "width": 420,
+      "height": 440,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "catPixelsPercent": 31.8
+    },
+    "3d": {
+      "width": 420,
+      "height": 440,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "catPixelsPercent": 44.9
+    },
+    "2d@150%": {
+      "width": 630,
+      "height": 660,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "catPixelsPercent": 31.7
+    }
+  }
+}

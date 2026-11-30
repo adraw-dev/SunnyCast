@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'" />
+  <title>SunnyCast · Personalización</title>
+  <link rel="stylesheet" href="./settings.css" />
+</head>
+<body>
+  <aside class="side">
+    <div class="brand">
+      <img src="../../assets/icon.png" alt="" class="brand-icon" />
+      <div>
+        <div class="brand-name">SunnyCast</div>
+        <div class="brand-sub">mascota de escritorio</div>
+      </div>
+    </div>
+    <div class="preview-card">
+      <canvas id="preview"></canvas>
+      <div class="preview-hint">Vista previa en vivo · escribe o mueve el ratón</div>
+    </div>
+    <div class="status" id="status"></div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="gatos" class="active">🐱 Gatos</button>
+      <button data-tab="accesorios">🎩 Accesorios</button>
+      <button data-tab="interaccion">⌨️ Interacción</button>
+      <button data-tab="ventana">🪟 Ventana</button>
+      <button data-tab="obs">🎥 OBS</button>
+    </nav>
+    <button class="quit" id="quit">Salir de SunnyCast</button>
+  </aside>
+
+  <main class="content">
+    <section data-panel="gatos" class="panel active">
+      <h1>Elige tu gato</h1>
+      <p class="lead">Todos comparten el mismo estilo; cada uno tiene colores, orejas, cola y gestos propios.</p>
+      <h3>Estilo</h3>
+      <div class="cards styles" id="style-cards"></div>
+      <h3>Ojos</h3>
+      <div class="group">
+        <label class="row"><span><b>Color de ojos</b><small>Por defecto, el color propio de cada gato.</small></span>
+          <span class="url"><input type="color" data-key="eyes.color" id="eye-color" /><button class="btn" id="eye-reset">Usar el del gato</button></span></label>
+        <label class="row"><span><b>Forma de los ojos</b></span>
+          <select data-key="eyes.shape">
+            <option value="round">Redondos</option>
+            <option value="almond">Almendrados</option>
+          </select></label>
+      </div>
+      <h3>Gato</h3>
+      <div class="cards" id="cat-cards"></div>
+    </section>
+
+    <section data-panel="accesorios" class="panel">
+      <h1>Accesorios</h1>
+      <p class="lead">Uno por zona, combinables entre sí. No modifican al gato: se quitan con un clic.</p>
+      <p class="lead note-3d" id="acc-note-3d" hidden>Estás usando el estilo 3D: cada accesorio se pone como un modelo 3D (el collar con cascabel es el del propio gato 3D). Los auriculares están en la pestaña Interacción.</p>
+      <div id="acc-slots"></div>
+    </section>
+
+    <section data-panel="interaccion" class="panel">
+      <h1>Interacción</h1>
+      <div class="group">
+        <label class="row"><span><b>Reaccionar al teclado</b><small>Cada tecla que pulsas se ilumina en su teclado y la pulsa la pata del lado correcto. No se guarda nada.</small></span><input type="checkbox" data-key="keyboardEnabled" /></label>
+        <label class="row"><span><b>Seguir el ratón</b><small>Los ojos y la cabeza miran hacia el cursor.</small></span><input type="checkbox" data-key="mouseFollowEnabled" /></label>
+        <label class="row"><span><b>Reaccionar a los clics</b><small>Usa su ratón cuando usas el tuyo. Clic corto: corazón. Mantén pulsada su cabeza para acariciarlo.</small></span><input type="checkbox" data-key="clickReactionsEnabled" /></label>
+        <label class="row"><span><b>Mostrar teclado</b><small>El teclado y el ratón del gato.</small></span><input type="checkbox" data-key="showKeyboard" /></label>
+      </div>
+      <div class="group">
+        <label class="row"><span><b>Mano del ratón</b><small>Lado en el que el gato tiene su ratón (y la pata que lo usa).</small></span>
+          <select data-key="mouseHand">
+            <option value="right">Diestro (ratón a su derecha)</option>
+            <option value="left">Zurdo (ratón a su izquierda)</option>
+          </select></label>
+        <label class="row"><span><b>Iluminación RGB del teclado</b><small>Teclas de colores, tira LED y reflejo en la mesa, en todos los estilos (en el clásico, también bajo el ratón).</small></span>
+          <select data-key="keyboardLight">
+            <option value="wave">Ola arcoíris</option>
+            <option value="breathe">Respiración</option>
+            <option value="reactive">Reactiva (se enciende al pulsar)</option>
+            <option value="off">Apagada</option>
+          </select></label>
+        <label class="row"><span><b>Distribución del teclado</b><small>ISO: español y latinoamericano (Enter alto y tecla &lt; &gt;). ANSI: inglés EE. UU.</small></span>
+          <select data-key="keyboardLayout">
+            <option value="iso">ISO (español / latinoamericano)</option>
+            <option value="ansi">ANSI (inglés EE. UU.)</option>
+          </select></label>
+        <label class="row"><span><b>Modo privacidad</b><small>El gato sólo sabe con qué mano escribes, no qué tecla. Actívalo antes de escribir contraseñas en directo. Atajo: Ctrl+Alt+P.</small></span><input type="checkbox" data-key="privacyMode" /></label>
+      </div>
+      <h3>Estilos 2D y 3D</h3>
+      <div class="group">
+        <label class="row"><span><b>Modelo de teclado</b></span>
+          <select data-key="keyboardModel">
+            <option value="65">Compacto 65 %</option>
+            <option value="98">98 teclas</option>
+            <option value="108">Completo (108)</option>
+            <option value="macbook">MacBook</option>
+          </select></label>
+        <label class="row"><span><b>Auriculares</b><small>El gato lleva auriculares.</small></span><input type="checkbox" data-key="headphones" /></label>
+        <label class="row"><span><b>Sonidos del gato</b><small>Teclas y ronroneo. Desactivados por defecto para no sonar en tu directo.</small></span><input type="checkbox" data-key="engineSounds" /></label>
+        <label class="row"><span><b>Burbuja con la tecla pulsada</b><small>Muestra la letra que escribes: no la actives si escribes contraseñas en directo.</small></span><input type="checkbox" data-key="keyBubbles" /></label>
+      </div>
+      <div class="group">
+        <label class="row col"><span><b>Velocidad de animación</b> <output data-out="animationSpeed"></output></span>
+          <input type="range" min="0.25" max="2.5" step="0.05" data-key="animationSpeed" data-format="x" /></label>
+        <label class="row col"><span><b>Dormirse tras inactividad</b> <output data-out="sleepAfterSeconds"></output></span>
+          <input type="range" min="0" max="600" step="10" data-key="sleepAfterSeconds" data-format="sleep" /></label>
+      </div>
+    </section>
+
+    <section data-panel="ventana" class="panel">
+      <h1>Ventana del gato</h1>
+      <div class="group">
+        <label class="row col"><span><b>Tamaño</b> <output data-out="scale"></output></span>
+          <input type="range" min="0.4" max="3" step="0.05" data-key="scale" data-format="pct" /></label>
+        <label class="row"><span><b>Siempre encima</b><small>Por encima de las demás ventanas.</small></span><input type="checkbox" data-key="window.alwaysOnTop" /></label>
+        <label class="row"><span><b>Atravesar clics (bloquear)</b><small>El ratón pasa a través del gato. Para moverlo, desactívalo desde la bandeja.</small></span><input type="checkbox" data-key="window.clickThrough" /></label>
+        <label class="row"><span><b>Mostrar en la barra de tareas</b><small>Útil para elegir la ventana en "Captura de ventana" de OBS.</small></span><input type="checkbox" data-key="window.showInTaskbar" /></label>
+        <label class="row"><span><b>Gato visible</b><small>Ocúltalo si sólo lo usas como fuente de navegador en OBS.</small></span><input type="checkbox" data-key="window.visible" /></label>
+        <div class="row"><span><b>Posición</b><small>Arrastra al gato para moverlo. Se recuerda al cerrar.</small></span><button class="btn" id="reset-pos">Recolocar en la esquina</button></div>
+      </div>
+      <div class="group">
+        <label class="row"><span><b>Borde tipo sticker</b><small>Contorno que lo separa del fondo del stream (útil con gatos oscuros).</small></span><input type="checkbox" data-key="sticker.enabled" /></label>
+        <label class="row"><span><b>Color del borde</b></span><input type="color" data-key="sticker.color" /></label>
+        <label class="row col"><span><b>Grosor del borde</b> <output data-out="sticker.width"></output></span>
+          <input type="range" min="1" max="12" step="0.5" data-key="sticker.width" data-format="px" /></label>
+        <label class="row"><span><b>Fondo de la ventana</b><small>Transparente para uso normal. Croma sólo si capturas la ventana en OBS y su fondo sale negro.</small></span>
+          <select data-key="background">
+            <option value="transparent">Transparente</option>
+            <option value="#00ff00">Croma verde</option>
+            <option value="#ff00ff">Croma magenta</option>
+          </select></label>
+      </div>
+    </section>
+
+    <section data-panel="obs" class="panel">
+      <h1>OBS Studio</h1>
+      <div class="group">
+        <label class="row"><span><b>Servidor para OBS</b><small>Sólo accesible desde este PC (127.0.0.1).</small></span><input type="checkbox" data-key="obs.enabled" /></label>
+        <label class="row"><span><b>Puerto</b><small>Cámbialo sólo si otro programa ya lo usa.</small></span><input type="number" min="1024" max="65535" data-key="obs.port" class="num" /></label>
+        <div class="row"><span><b>URL de la fuente</b><small id="obs-status"></small></span>
+          <span class="url"><code id="obs-url">—</code><button class="btn" id="copy-url">Copiar</button></span></div>
+      </div>
+      <div class="howto">
+        <h2>Opción recomendada · Fuente de navegador</h2>
+        <ol>
+          <li>En OBS, en <b>Fuentes</b> pulsa <b>+</b> → <b>Navegador</b>.</li>
+          <li>Pega la URL de arriba. Tamaño: <b>840 × 880</b> con los estilos 2D y 3D, <b>720 × 708</b> con el clásico o <b>520 × 644</b> con el chibi.</li>
+          <li>Deja el <b>CSS personalizado</b> por defecto. El fondo ya es transparente.</li>
+          <li>Coloca y escala la fuente donde quieras en tu escena.</li>
+        </ol>
+        <p>El gato de OBS recibe tus teclas, clics y caricias en tiempo real, y cambia al instante cuando eliges otro gato o accesorio aquí. Puedes ocultar la ventana del escritorio y seguir usándolo en OBS.</p>
+        <h2>Alternativa · Captura de ventana</h2>
+        <p>Si prefieres capturar la ventana "SunnyCast": activa <i>Mostrar en la barra de tareas</i>, elige <i>Fondo de la ventana → Croma verde</i> y en OBS añade a esa fuente el filtro <b>Clave cromática</b> (verde). La captura de ventana de OBS no siempre conserva la transparencia, por eso se recomienda la fuente de navegador.</p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./settings.js"></script>
+</body>
+</html>

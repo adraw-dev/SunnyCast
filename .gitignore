@@ -1,0 +1,3 @@
+node_modules/
+# Se genera con npm install (npm run build:engine)
+src/shared/vendor/engine/

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>SunnyCast · galería de capturas</title>
+  <style>
+    body { margin: 0; padding: 16px; font: 13px system-ui, sans-serif; color: #222;
+      background: repeating-conic-gradient(#e9e9ef 0 25%, #fafafa 0 50%) 0 0 / 20px 20px; }
+    h2 { margin: 18px 0 8px; font-size: 15px; background: #fff; display: inline-block; padding: 2px 8px; border-radius: 6px; }
+    .grid { display: flex; flex-wrap: wrap; gap: 10px; }
+    figure { margin: 0; text-align: center; }
+    figcaption { background: #fff; border-radius: 4px; padding: 1px 4px; display: inline-block; }
+    canvas { width: 540px; height: 495px; display: block; }
+    canvas.crop { width: 495px; height: 495px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="./snapshot.js"></script>
+</body>
+</html>
