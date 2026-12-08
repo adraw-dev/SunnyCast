@@ -1,77 +1,101 @@
 <div align="center">
 
-# ☀️🐱 SunnyCast
+<img src="src/assets/icon.png" alt="Logo de SunnyCast" width="128" />
 
-**Un gato que escribe contigo.** Mascota de escritorio para streamers: se sienta detrás de su
-propio teclado, pulsa las mismas teclas que tú, usa su ratón y aparece en OBS con fondo transparente.
+# SunnyCast
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-45-47848F?logo=electron&logoColor=white)
-![OBS](https://img.shields.io/badge/OBS-listo-302E31?logo=obsstudio&logoColor=white)
-![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green)
+**Un gato que escribe contigo.**
 
-<img src="docs/snapshots/2d-navidad.png" width="420" alt="SunnyCast: el gato Sunny con gorrito de Navidad y teclado RGB">
+Mascota de escritorio para streamers: se sienta detrás de su propio teclado, pulsa las mismas teclas que tú, usa su ratón y aparece en OBS con fondo transparente.
+
+<br />
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![esbuild](https://img.shields.io/badge/esbuild-FFCF00?style=flat-square&logo=esbuild&logoColor=black)
+![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white)
 
 </div>
 
-## ✨ Qué hace
+---
 
-- ⌨️ **Teclea contigo**: pulsa la tecla exacta que pulsas tú, con la pata del lado correcto.
-- 🖱️ **Usa su ratón** mientras escribe con la otra pata, y sigue tu cursor con la mirada.
-- 😺 **Está vivo**: parpadea, respira, mueve la cola, bosteza, se acicala y se duerme si no haces nada.
-- 🎨 **4 estilos**, **8 gatos** y **24 accesorios** combinables (gorrito de ranita, de Navidad, gafas, lazos…).
-- 🌈 **Teclado RGB** con modos ola, respiración y reactivo.
-- 🎥 **Fuente para OBS** con transparencia real.
-- 🔒 **Modo privacidad** (`Ctrl+Alt+P`): el gato deja de mostrar qué teclas pulsas.
+## Qué es
 
-## 🖼️ Estilos
+SunnyCast es un gato de escritorio que escribe al mismo ritmo que tú: pulsa la tecla exacta que pulsas, con la pata del lado correcto. Aparece en OBS con fondo transparente y tiene un modo privacidad para ocultar lo que escribes en directo.
 
-| 2D | 3D | Clásico | Chibi |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/snapshots/2d-reposo.png" width="190"> | <img src="docs/snapshots/3d-reposo.png" width="190"> | <img src="docs/snapshots/gato-Sunny.png" width="190"> | <img src="docs/snapshots/chibi-Sunny.png" width="190"> |
+## Módulos
 
-| Gorrito de ranita | Accesorios en 3D | Teclado RGB | Modo privacidad |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/snapshots/2d-ranita.png" width="190"> | <img src="docs/snapshots/3d-navidad.png" width="190"> | <img src="docs/snapshots/3d-teclado-rgb.png" width="190"> | <img src="docs/snapshots/2d-privacidad.png" width="190"> |
+| | Módulo | Qué hace |
+|:-:|---|---|
+| ⌨️ | **Teclea contigo** | Pulsa la tecla exacta que pulsas tú, con la pata del lado correcto. |
+| 🖱️ | **Usa su ratón** | Maneja el ratón con una pata mientras escribe con la otra, y sigue tu cursor con la mirada. |
+| 🎨 | **Gatos y accesorios** | 4 estilos (2D, 3D, clásico y chibi), 8 gatos y 24 accesorios combinables. |
+| 🌈 | **Teclado RGB** | Modos ola, respiración y reactivo. |
+| 🎥 | **Fuente para OBS** | Página local con transparencia real, lista para una fuente de navegador. |
+| 🔒 | **Modo privacidad** | `Ctrl+Alt+P`: el gato deja de mostrar qué teclas pulsas. |
 
-## 🚀 Instalación
+Además: vive en la bandeja del sistema, se duerme si no haces nada, se acaricia manteniendo pulsada su cabeza y guarda tu configuración sola.
 
-Necesitas Windows 10/11 y [Node.js](https://nodejs.org) 20 o superior (versión LTS).
+## Stack
 
-1. Haz doble clic en **`Instalar SunnyCast.cmd`**. Instala lo necesario y crea el acceso directo **SunnyCast** en tu escritorio.
-2. Abre SunnyCast desde ese acceso directo. Solo tienes que instalar una vez.
+| Capa | Herramientas |
+|---|---|
+| Aplicación | Electron 45 · JavaScript · Node.js 20 o superior |
+| Gráficos | Three.js 0.187 (estilo 3D) · motor 2D/3D de terceros en `vendor/engine` (MIT, TypeScript) |
+| Sistema | uiohook-napi (teclado y ratón globales) · servidor HTTP local con SSE para OBS |
+| Compilación y pruebas | esbuild (motor) · node:test |
 
-Si no tienes Node.js, el instalador abre su web para que lo descargues.
+Electron da una ventana transparente que deja pasar los clics, y el motor del gato se compila una vez con esbuild para que la app y la fuente de OBS usen el mismo código.
 
-<details>
-<summary>Para desarrolladores</summary>
+## Correr en desarrollo
 
-```powershell
+Requisitos: Windows 10 u 11 y [Node.js](https://nodejs.org) 20 o superior (versión LTS).
+
+Para usarlo sin programar, haz doble clic en `Instalar SunnyCast.cmd`. Instala lo necesario y crea el acceso directo **SunnyCast** en el escritorio.
+
+```bash
 npm install
+```
+
+Instala las dependencias y compila el motor 2D/3D automáticamente.
+
+```bash
 npm start
 ```
 
-También puedes abrirlo con doble clic en **`SunnyCast.cmd`**.
+Abre SunnyCast. Si el gato no reacciona al teclado, guarda el proyecto en una ruta corta (por ejemplo `C:\Proyectos\sunnycast`): con rutas de más de 260 caracteres Windows rechaza el gancho de teclado. Las apps que se ejecutan como administrador no dejan ver sus teclas a SunnyCast.
 
-</details>
+```bash
+npm test
+```
 
-- **Arrastra** al gato para moverlo y **clic derecho** para abrir su menú.
-- **Mantén pulsada su cabeza** para acariciarlo.
-- Todo se personaliza desde el menú y se guarda solo.
+Comprueba las 33 pruebas del proyecto.
 
-## 🎥 En OBS
+## Estructura
 
-1. Abre SunnyCast y copia la URL de la pestaña **OBS** del menú (`http://127.0.0.1:39271/obs/`).
-2. En OBS: **Fuentes → + → Navegador**, pega la URL y usa **840 × 880**.
-3. Listo: el fondo ya es transparente y el gato reacciona en directo.
+```
+src/
+├── main/        proceso principal: ventanas, bandeja, teclado, OBS y configuración
+├── preload/     puentes seguros entre procesos
+├── renderer/    ventanas: pet/ (el gato), settings/ (menú), snapshot/ (capturas)
+├── obs/         página de la fuente de navegador para OBS
+├── shared/      motor, gatos, accesorios y recursos (también los usa OBS)
+└── assets/      icono de la aplicación
+vendor/engine/   motor 2D/3D de terceros (MIT), en TypeScript
+scripts/         compila el motor y crea el acceso directo
+test/            pruebas con node:test
+docs/            guía, personalización, análisis y capturas
+```
 
-## 📚 Más
+## Documentación
 
-- [Guía completa](docs/GUIA.md): opciones, OBS, privacidad y solución de problemas.
-- [Personalizar](docs/PERSONALIZAR.md): crea tus propios gatos y accesorios.
-- `npm test` y `npm run snapshot` comprueban que todo funciona.
-
-## 📄 Licencia
-
-[MIT](LICENSE). Los estilos 2D y 3D usan un motor de animación de terceros con licencia MIT
-([`vendor/engine`](vendor/engine/LICENSE)).
+- [`docs/GUIA.md`](docs/GUIA.md): instalación, uso, OBS, personalización del menú y privacidad.
+- [`docs/PERSONALIZAR.md`](docs/PERSONALIZAR.md): cómo añadir gatos, animaciones y accesorios.
+- [`docs/ANALISIS.md`](docs/ANALISIS.md): análisis del proyecto de referencia y decisiones de diseño.
+- [`docs/snapshots/`](docs/snapshots/): capturas de los gatos, estilos y accesorios.
+- [`LICENSE`](LICENSE): licencia MIT. El motor de [`vendor/engine`](vendor/engine/LICENSE) también es MIT.
